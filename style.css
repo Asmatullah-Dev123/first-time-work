@@ -1,0 +1,27 @@
+.navbar{
+
+            background-color: aqua ;
+            height: 100px;
+            width: 1200px;
+            float: left;
+        }
+        .sidebar{
+            background-color: blue;
+            height: 300px;
+            width: 400px;
+            float: left;
+        }
+        .content{
+            background-color: blueviolet;
+            height: 300px;
+            width: 800px;
+            float: left;
+        }
+        .footer{
+            background-color: rgb(190, 29, 56) ;
+            height: 100px;
+            width: 1200px;
+            float: left;
+
+
+        }
